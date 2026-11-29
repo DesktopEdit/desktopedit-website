@@ -84,6 +84,9 @@ h1 span { color: var(--gold); }
     white-space: nowrap;
 }
 .button:hover { background: #ffe18a; }
+.button-outline { background: transparent; color: var(--gold); border-color: var(--gold); }
+.button-outline:hover { background: #342b16; }
+.download-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .download-note { margin-top: 11px; color: var(--muted); font-size: .83rem; }
 
 .editor {
@@ -208,16 +211,30 @@ kbd {
 }
 .release { padding-block: clamp(58px, 8vw, 92px); }
 .release-inner {
-    display: flex;
-    align-items: center;
-    gap: clamp(16px, 3vw, 30px);
     padding: clamp(22px, 4vw, 38px);
     background: #1e1c14;
     border: 1px solid #4d432c;
     border-radius: 12px;
 }
+.release-header { display: flex; align-items: center; gap: clamp(16px, 3vw, 30px); }
 .release-inner h2 { font-size: clamp(1.55rem, 3vw, 2rem); margin-bottom: 8px; }
-.release .button { margin-left: auto; }
+.release-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-block: 24px 18px;
+}
+.release-option {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px;
+    border: 1px solid #4d432c;
+    border-radius: 8px;
+}
+.release-option h3 { margin-bottom: 4px; }
+.release-option h3 + p { flex: 1; margin-bottom: 16px; color: var(--muted); }
+.release-note { color: var(--muted); font-size: .9rem; }
 .release details { margin-top: 12px; color: var(--muted); font-size: .83rem; }
 .release details code { overflow-wrap: anywhere; }
 .release summary { cursor: pointer; width: fit-content; }
@@ -233,8 +250,7 @@ kbd {
     .shell { width: calc(100% - 36px); }
     .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .shortcuts { grid-template-columns: minmax(0, 1fr); }
-    .release-inner { flex-wrap: wrap; }
-    .release .button { margin-left: 0; }
+    .release-options { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 480px) {
     .header-inner { min-height: 0; flex-wrap: wrap; gap: 8px; padding-block: 10px 13px; }

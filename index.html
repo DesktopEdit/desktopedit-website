@@ -33,8 +33,8 @@
                 <h1 id="hero-title">DesktopEdit</h1>
                 <p class="intro">A Windows text editor for code, logs, and data. Search and edit across files, inspect structured data, and resume your workspace with unsaved edits intact.</p>
                 <div class="download-actions">
-                    <a class="button" href="downloads/2026.12.3-8/DesktopEdit.exe" download>Download Portable</a>
-                    <a class="button button-outline" href="downloads/2026.12.3-8/DesktopEdit.msi" download>Download Installer</a>
+                    <a class="button" href="downloads/2026.12.3-12/DesktopEdit.exe" download>Download Portable</a>
+                    <a class="button button-outline" href="downloads/2026.12.3-12/DesktopEdit.msi" download>Download Installer</a>
                 </div>
                 <p class="download-note">Windows x64 · Portable EXE or MSI installer</p>
             </div>
@@ -108,40 +108,39 @@
                     <img src="assets/DesktopEdit-500.png" width="80" height="80" alt="" loading="lazy">
                     <div>
                         <h2 id="download-title">Get DesktopEdit</h2>
-                        <p>Version 2026.12.3+8 · Windows x64</p>
+                        <p>Version 2026.12.3+12 · Windows x64</p>
                     </div>
                 </div>
                 <div class="release-options">
                     <article class="release-option">
                         <h3>Portable</h3>
                         <p>Open DesktopEdit.exe directly from any folder.</p>
-                        <a class="button" href="downloads/2026.12.3-8/DesktopEdit.exe" download>Download Portable</a>
+                        <a class="button" href="downloads/2026.12.3-12/DesktopEdit.exe" download>Download Portable</a>
                         <p class="download-note">EXE · 14.9 MiB</p>
                         <details>
                             <summary>SHA-256 checksum for DesktopEdit.exe</summary>
-                            <code>ba3c5c834747e92c0b4c21cccd721f3d11405b041f6f90632a0711cd3d5720bc</code>
+                            <code>fe0dfdbc4d50f2e2bd52d29a65210fbed6a92e144e17f08b4e02a37252f557bb</code>
                         </details>
                     </article>
                     <article class="release-option">
                         <h3>Installer</h3>
                         <p>Install DesktopEdit for your Windows account and add a Start menu shortcut.</p>
-                        <a class="button button-outline" href="downloads/2026.12.3-8/DesktopEdit.msi" download>Download Installer</a>
+                        <a class="button button-outline" href="downloads/2026.12.3-12/DesktopEdit.msi" download>Download Installer</a>
                         <p class="download-note">MSI · 5.7 MiB</p>
                         <details>
                             <summary>SHA-256 checksum for DesktopEdit.msi</summary>
-                            <code>994905d7cffa75bbfe57223141d239d26a38c264876a2f5889c445c0980a6252</code>
+                            <code>3caea5e6e0670591ffd6516c43ca438f10b00691d1d7c5522cab70a26920d954</code>
                         </details>
                     </article>
                 </div>
                 <p class="release-note">Both downloads are signed by EmuKey LLC. DesktopEdit uses the Microsoft Edge WebView2 Runtime.</p>
                 <details>
-                    <summary>What's new in 2026.12.3+8</summary>
+                    <summary>What's new in 2026.12.3+12</summary>
                     <ul>
-                        <li>Ctrl+C copies the highlighted text from the active tab even when another control has focus.</li>
-                        <li>Saving detects external changes that keep the original size and timestamp. Save As and selection exports also check alternate paths before overwriting open files.</li>
-                        <li>Find Previous locates overlapping matches. Regex replacement supports named captures, and Preserve case handles mixed capitalization.</li>
-                        <li>Quick Find, bookmark navigation, selected-text checksums, DOS command output, and local editor scripting expand everyday editing workflows.</li>
-                        <li>Recovery, mixed line endings, and large-file editing received fixes.</li>
+                        <li>Switching back to DesktopEdit no longer prompts to reload a text file when only its Windows file attributes changed. Real external edits still trigger the warning.</li>
+                        <li>Session and macro exports and project creation protect open files through alternate Windows paths. Session restore also selects the intended tab through a directory junction.</li>
+                        <li>Large-text and hex tabs keep working after a file rename. Rename also protects other open files and the current project.</li>
+                        <li>Command-line wildcards handle brackets in filenames and match Unicode characters. Go To keeps the caret at a valid character boundary when a line contains an emoji.</li>
                     </ul>
                 </details>
             </div>

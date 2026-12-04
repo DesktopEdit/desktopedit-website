@@ -1,12 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
-  <rect x=".5" y=".5" width="63" height="63" rx="12" fill="#fff8e4" stroke="#bba86a"/>
   <g fill="#0a1130">
-    <rect x="5" y="6" width="54" height="42" rx="5.5"/>
-    <path d="M27 46h10v9H27z"/>
-    <rect x="17" y="52" width="30" height="5" rx="1.6"/>
+    <path d="M25 44h14v9h8a4 4 0 0 1 0 8H17a4 4 0 0 1 0-8h8z"/>
+    <rect x="3" y="4" width="58" height="45" rx="7"/>
   </g>
+  <g id="bezel" fill="#ffffff">
+    <path d="M28 44h8v12h11a1 1 0 0 1 0 2H17a1 1 0 0 1 0-2h11z"/>
+    <rect x="6" y="7" width="52" height="39" rx="4.5"/>
+  </g>
+  <rect x="10.5" y="11.5" width="43" height="30" rx="2.5" fill="#0a1130"/>
   <g fill="#ffd23f">
-    <path fill-rule="evenodd" d="M13 16h8.6C28.3 16 32 20.6 32 27s-3.7 11-10.4 11H13V16zm6 5.7v10.6h2.1c3.1 0 4.9-2.1 4.9-5.3s-1.8-5.3-4.9-5.3H19z"/>
-    <path d="M35 16h16v5.6H41v2.8h9.1v5.3H41v2.7h10V38H35V16z"/>
+    <path fill-rule="evenodd" d="M15 17h7.2c6 0 9.3 3.8 9.3 9.5S28.2 36 22.2 36H15V17zm5 4.8v9.4h1.9c2.8 0 4.4-1.7 4.4-4.7s-1.6-4.7-4.4-4.7H20z"/>
+    <path d="M34 17h15v4.8H39v2.4h9v4.5h-9v2.5h10V36H34V17z"/>
   </g>
 </svg>

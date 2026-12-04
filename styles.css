@@ -5,7 +5,7 @@
     --border: #38372f;
     --text: #f5f2e9;
     --muted: #b4b0a4;
-    --gold: #f5cc57;
+    --gold: #ffd23f;
     --mono: "Cascadia Mono", Consolas, monospace;
     font-family: "Segoe UI", system-ui, sans-serif;
     background: var(--background);
@@ -17,6 +17,7 @@
 [hidden] { display: none !important; }
 body, figure, dl, dd, h1, h2, h3, p { margin: 0; }
 img { display: block; }
+.brand-mark { flex: none; border-radius: 18%; background: #fff8e4; }
 a { color: inherit; }
 button { font: inherit; }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }

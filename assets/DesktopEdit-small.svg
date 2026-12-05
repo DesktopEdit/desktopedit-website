@@ -1,6 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
-  <path fill="#0a1130" d="M2 1h12v1h1v9h-1v1h-4v1h3v3H3v-3h3v-1H2v-1H1V2h1z"/>
-  <path id="bezel" fill="#ffffff" d="M2 2h12v9H9v3h3v1H4v-1h3v-3H2z"/>
-  <path fill="#0a1130" d="M3 3h10v7H3z"/>
-  <path fill="#ffd23f" fill-rule="evenodd" d="M4 4h3v1h1v3H7v1H4V4zm1 1v3h2V5H5zM9 4h3v1h-2v1h2v1h-2v1h2v1H9V4z"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="40" fill="#0a1130"/>
+  <path d="M34 36h40a60 60 0 0 1 0 120h-40z" fill="none" stroke="#ffd23f" stroke-width="16" stroke-linejoin="round"/>
+  <g fill="#ffffff" stroke="#0a1130" stroke-width="7" paint-order="stroke">
+    <rect x="52" y="52" width="108" height="18" rx="9"/>
+    <rect x="52" y="87" width="84" height="18" rx="9"/>
+    <rect x="52" y="122" width="108" height="18" rx="9"/>
+  </g>
 </svg>

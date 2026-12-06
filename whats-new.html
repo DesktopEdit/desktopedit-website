@@ -35,6 +35,18 @@
     <main class="release-history shell" id="main">
         <h1>What's new</h1>
         <article>
+            <h2>2026.12.6+5</h2>
+            <time datetime="2026-12-06">December 6, 2026</time>
+            <ul>
+                <li>Macros now work like UltraEdit's. Recording keeps the keys you press (Home, End, Ctrl+Right, Shift+Down, Backspace, Enter), the text you type, your Quick Find, Find and Replace searches, and any menu or command palette command.</li>
+                <li>Play a macro a number of times, to the end of the file (it stops when a search finds nothing more), or in every open file. One Undo reverses the whole playback.</li>
+                <li>New macro and Edit macro show a macro as readable steps, one per line, such as <code>Key End</code>, <code>Type ";"</code> and <code>ReplaceAll {"search": "a", "replace": "b"}</code>. Cancel recording throws a recording away.</li>
+                <li>Advanced → Text toolbox adds 118 text tools in 12 groups: case, lines, whitespace and characters, encoding, numbers, dates and times, JSON and data, Markdown, reports, extraction, code, and generators. Every tool is also in the command palette.</li>
+                <li>A few of them: remove or keep lines that match, align lines on <code>=</code>, Base32 and Punycode, numbers to words and Roman numerals, add days to dates, sort JSON keys, JSON to YAML, CSV to SQL INSERT statements, Markdown lists and a table of contents, readability, and extracting IP addresses.</li>
+                <li>The command palette finds commands with dots or slashes in their names, such as dot.case, instead of treating them as file paths.</li>
+            </ul>
+        </article>
+        <article>
             <h2>2026.12.6+4</h2>
             <time datetime="2026-12-06">December 6, 2026</time>
             <ul>

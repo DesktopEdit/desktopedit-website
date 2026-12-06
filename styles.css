@@ -271,6 +271,10 @@ kbd {
 .release-option h3 { margin-bottom: 4px; }
 .release-option h3 + p { flex: 1; margin-bottom: 16px; color: var(--muted); }
 .release-note { color: var(--muted); font-size: .9rem; }
+.requirements { margin-block: 22px 10px; }
+.requirements h3 { margin-bottom: 4px; }
+.requirements p { color: var(--muted); max-width: 70ch; }
+.requirements a { color: var(--accent); }
 .release details { margin-top: 12px; color: var(--muted); font-size: .83rem; }
 .release details code { overflow-wrap: anywhere; }
 .release summary { cursor: pointer; width: fit-content; }

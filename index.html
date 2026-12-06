@@ -12,7 +12,7 @@
     <link rel="icon" href="assets/DesktopEdit-small.svg?v=5" type="image/svg+xml" sizes="any">
     <link rel="apple-touch-icon" href="assets/DesktopEdit-500.png?v=5">
     <script src="theme.js?v=1"></script>
-    <link rel="stylesheet" href="styles.css?v=4">
+    <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -24,6 +24,7 @@
             </a>
             <nav aria-label="Main navigation">
                 <a href="#features">Features</a>
+                <a href="#screenshots">Screenshots</a>
                 <a href="#shortcuts">Shortcuts</a>
                 <a href="whats-new.html">What's New</a>
                 <a class="nav-download" href="#download">Download</a>
@@ -47,31 +48,39 @@
                 <p class="download-note">Windows x64 · Portable EXE or MSI installer</p>
             </div>
 
-            <figure class="editor" aria-labelledby="preview-title">
-                <div class="editor-title">
-                    <img class="brand-mark" src="assets/DesktopEdit-small.svg?v=5" width="20" height="20" alt="">
-                    <span id="preview-title">Explore a sample log</span>
-                    <span class="preview-caption">Sample data</span>
-                </div>
-                <div class="editor-tab"><span class="tab-status" aria-hidden="true"></span> server.log</div>
-                <div class="log-filters" role="group" aria-label="Filter the sample by log level" hidden>
-                    <span class="filter-label">Show</span>
-                    <button type="button" data-filter="all" aria-pressed="true">All</button>
-                    <button type="button" data-filter="INFO" aria-pressed="false">Info</button>
-                    <button type="button" data-filter="WARN" aria-pressed="false">Warnings</button>
-                    <button type="button" data-filter="ERROR" aria-pressed="false">Errors</button>
-                </div>
-                <div class="log" aria-label="Sample log entries" role="region" tabindex="0">
-                    <div class="log-row" data-level="INFO"><span class="line-no" aria-hidden="true">1</span><time>08:42:01</time><span class="level">INFO</span><span>HTTP server started</span></div>
-                    <div class="log-row" data-level="INFO"><span class="line-no" aria-hidden="true">2</span><time>08:42:03</time><span class="level">INFO</span><span>GET /health 200</span></div>
-                    <div class="log-row" data-level="WARN"><span class="line-no" aria-hidden="true">3</span><time>08:42:07</time><span class="level">WARN</span><span>Database latency at 840 ms</span></div>
-                    <div class="log-row" data-level="INFO"><span class="line-no" aria-hidden="true">4</span><time>08:42:08</time><span class="level">INFO</span><span>GET /api/status 200</span></div>
-                    <div class="log-row" data-level="ERROR"><span class="line-no" aria-hidden="true">5</span><time>08:42:10</time><span class="level">ERROR</span><span>GET /api/report 504</span></div>
-                    <div class="log-row" data-level="WARN"><span class="line-no" aria-hidden="true">6</span><time>08:42:12</time><span class="level">WARN</span><span>Retrying report request</span></div>
-                    <div class="log-row" data-level="INFO"><span class="line-no" aria-hidden="true">7</span><time>08:42:14</time><span class="level">INFO</span><span>GET /api/report 200</span></div>
-                </div>
-                <div class="editor-status"><span id="log-count" role="status">7 lines</span><span>UTF-8 · CRLF</span></div>
+            <figure class="hero-shot">
+                <a href="assets/screens/hero-2880.webp"><img src="assets/screens/hero-1440.webp" srcset="assets/screens/hero-1440.webp 1440w, assets/screens/hero-2880.webp 2880w" sizes="(min-width: 1360px) 1280px, 94vw" width="1440" height="900" alt="DesktopEdit editing a TypeScript file in the Dark theme, with the project's files in Explorer, several open tabs, a breadcrumb bar, and Git marks beside the changed lines." fetchpriority="high"></a>
             </figure>
+        </section>
+
+        <section class="gallery shell" id="screenshots" aria-labelledby="gallery-title">
+            <h2 id="gallery-title">A closer look</h2>
+            <div class="gallery-grid">
+                <figure>
+                    <a href="assets/screens/macro-large.webp"><img src="assets/screens/macro.webp" width="1200" height="750" loading="lazy" alt="Macros you can read: A recorded macro shown as steps you can edit, here adding a status column to every line of a CSV file."></a>
+                    <figcaption><strong>Macros you can read</strong> A recorded macro shown as steps you can edit, here adding a status column to every line of a CSV file.</figcaption>
+                </figure>
+                <figure>
+                    <a href="assets/screens/sftp-large.webp"><img src="assets/screens/sftp.webp" width="1200" height="750" loading="lazy" alt="Files on your servers: Open, edit, and save files over SFTP or FTPS, with the password kept in Windows Credential Manager."></a>
+                    <figcaption><strong>Files on your servers</strong> Open, edit, and save files over SFTP or FTPS, with the password kept in Windows Credential Manager.</figcaption>
+                </figure>
+                <figure>
+                    <a href="assets/screens/compare-large.webp"><img src="assets/screens/compare.webp" width="1200" height="750" loading="lazy" alt="Side-by-side comparison: Compare a file with its last Git commit, step through each difference, and keep the original where you want it."></a>
+                    <figcaption><strong>Side-by-side comparison</strong> Compare a file with its last Git commit, step through each difference, and keep the original where you want it.</figcaption>
+                </figure>
+                <figure>
+                    <a href="assets/screens/soft-light-large.webp"><img src="assets/screens/soft-light.webp" width="1200" height="750" loading="lazy" alt="Soft Light theme: A warm, off-white page for long sessions, shown with a query tidied by Format SQL."></a>
+                    <figcaption><strong>Soft Light theme</strong> A warm, off-white page for long sessions, shown with a query tidied by Format SQL.</figcaption>
+                </figure>
+                <figure>
+                    <a href="assets/screens/column-large.webp"><img src="assets/screens/column.webp" width="1200" height="750" loading="lazy" alt="Column selection: Select a rectangle, like the times in a log, to copy, type over, or fill it in one step."></a>
+                    <figcaption><strong>Column selection</strong> Select a rectangle, like the times in a log, to copy, type over, or fill it in one step.</figcaption>
+                </figure>
+                <figure>
+                    <a href="assets/screens/toolbox-large.webp"><img src="assets/screens/toolbox.webp" width="1200" height="750" loading="lazy" alt="Text toolbox: 118 tools in 12 groups, such as sorting JSON keys, CSV to SQL INSERT statements, and JSON to YAML."></a>
+                    <figcaption><strong>Text toolbox</strong> 118 tools in 12 groups, such as sorting JSON keys, CSV to SQL INSERT statements, and JSON to YAML.</figcaption>
+                </figure>
+            </div>
         </section>
 
         <section class="features shell" id="features" aria-labelledby="features-title">
@@ -162,6 +171,5 @@
             <p>DesktopEdit by <a href="https://emukey.com/">EmuKey LLC</a></p>
         </div>
     </footer>
-    <script src="preview.js" defer></script>
 </body>
 </html>

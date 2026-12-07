@@ -1,42 +1,46 @@
-(() => {
-    const root = document.documentElement;
-    const system = window.matchMedia("(prefers-color-scheme: dark)");
-    let preferred;
-    try {
-        const saved = localStorage.getItem("theme");
-        if (saved === "light" || saved === "dark") preferred = saved;
-    } catch {
-        // The browser may disable storage.
-    }
-    if (preferred) root.dataset.theme = preferred;
+// Color theme switch: System (the default), Light or Dark, the same switch as browsedark.com.
+// The choice is kept in this browser; System follows the computer's setting, even when it changes.
+(function () {
+  var key = 'theme';
+  var root = document.documentElement;
+  var media = window.matchMedia('(prefers-color-scheme: dark)');
+  var choice = 'system';
+  try {
+    var saved = localStorage.getItem(key);
+    if (saved === 'light' || saved === 'dark') choice = saved;
+  } catch (e) {}
 
-    document.addEventListener("DOMContentLoaded", () => {
-        const button = document.querySelector("#theme-toggle");
-        const icon = button.querySelector(".icon");
-        const label = button.querySelector(".label");
-        const themeColors = document.querySelectorAll('meta[name="theme-color"]');
-        const isDark = () => preferred ? preferred === "dark" : system.matches;
-        const render = () => {
-            const dark = isDark();
-            icon.textContent = dark ? "☀" : "☾";
-            label.textContent = dark ? "Light mode" : "Dark mode";
-            button.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
-            if (preferred) {
-                for (const meta of themeColors) meta.content = dark ? "#11110f" : "#faf8f0";
-            }
-        };
-        button.addEventListener("click", () => {
-            preferred = isDark() ? "light" : "dark";
-            root.dataset.theme = preferred;
-            try {
-                localStorage.setItem("theme", preferred);
-            } catch {
-                // The current page still uses the selected theme.
-            }
-            render();
-        });
-        system.addEventListener("change", render);
-        render();
-        button.hidden = false;
-    });
+  function apply() {
+    var theme = choice === 'system' ? (media.matches ? 'dark' : 'light') : choice;
+    root.setAttribute('data-theme', theme);
+    root.setAttribute('data-theme-choice', choice);
+    var metas = document.querySelectorAll('meta[name="theme-color"]');
+    for (var m = 0; m < metas.length; m++) metas[m].content = theme === 'dark' ? '#11110f' : '#faf8f0';
+    var buttons = document.querySelectorAll('[data-theme-set]');
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute('aria-pressed', String(buttons[i].getAttribute('data-theme-set') === choice));
+    }
+  }
+
+  function wire() {
+    var buttons = document.querySelectorAll('[data-theme-set]');
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].addEventListener('click', function () {
+        choice = this.getAttribute('data-theme-set');
+        try {
+          if (choice === 'system') localStorage.removeItem(key);
+          else localStorage.setItem(key, choice);
+        } catch (e) {}
+        apply();
+      });
+    }
+    apply();
+  }
+
+  apply();
+  var follow = function () { if (choice === 'system') apply(); };
+  if (media.addEventListener) media.addEventListener('change', follow);
+  else if (media.addListener) media.addListener(follow);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire);
+  else wire();
 })();

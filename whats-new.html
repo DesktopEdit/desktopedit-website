@@ -37,6 +37,18 @@
     <main class="release-history shell" id="main">
         <h1>What's new</h1>
         <article>
+            <h2>2026.12.6+10</h2>
+            <time datetime="2026-12-06">December 6, 2026</time>
+            <ul>
+                <li>DesktopEdit now looks for an update every time it starts and, when there is one, opens What’s New with an Update now button.</li>
+                <li>New in Settings → Updates: choose Install updates automatically to have DesktopEdit download an update in the background and install it when you close DesktopEdit, or Don’t check for updates. Showing What’s New stays the default.</li>
+                <li>Macros: Replace all in selection, scoped Find next, Find previous, pickers such as Paste from history, and Yes/No questions now play back the way they were recorded. A playback with Replace is one undo step again, Play to end of file no longer edits the last line twice, and Play on all open files goes on past a file that fails.</li>
+                <li>Text toolbox: the number tools understand 1e5 and item-5, keep very long numbers exact, and no longer round to NaN. The JSON tools refuse numbers they can’t keep exactly, Roman numerals to numbers leaves the word I alone, ISO dates are checked and shown in the time zone they were written in, the CSV tools keep rows holding an empty quoted value and repeated headers, JSON to YAML quotes values ending in a colon, Title Case leaves 2nd alone, and Base64URL decode accepts wrapped text.</li>
+                <li>Format SQL tells PostgreSQL from T-SQL more reliably, so operators such as -&gt;&gt;, &amp;&amp; and @&gt; stay intact. It formats each T-SQL batch separately so GO stays on its own line, and it never changes text inside quotes.</li>
+                <li>Expand selection no longer selects between two separate groups in parentheses, Add carets to line ends keeps carets you already had, the Soft Light theme’s gutter follows Theme colors, and SHA-256, SHA-1 and SHA-512 hash a Windows-style (CRLF) file the way it’s saved.</li>
+            </ul>
+        </article>
+        <article>
             <h2>2026.12.6+9</h2>
             <time datetime="2026-12-06">December 6, 2026</time>
             <ul>

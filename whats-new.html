@@ -37,6 +37,19 @@
     <main class="release-history shell" id="main">
         <h1>What's new</h1>
         <article>
+            <h2>2026.12.6+11</h2>
+            <time datetime="2026-12-06">December 6, 2026</time>
+            <ul>
+                <li>Updates show their progress: What’s New has a progress bar with the percent, megabytes and what DesktopEdit is doing, and the status bar shows an update downloading in the background. A download that fails says so in plain words, with a Retry button, and the status bar says when an update is ready.</li>
+                <li>When an update can’t replace a portable copy, DesktopEdit says why and starts again unchanged. Closing during Update now while a document is still saving tells you why it waited, and the update installs at the next close.</li>
+                <li>Macros: a recorded Find next in a selection, in columns or with Preserve case plays back with the search it was recorded with.</li>
+                <li>Find in Files: replacements with $1, named groups (including Rust’s (?P&lt;name&gt;…)) and escapes work the way they do in the editor, and Unix-style regular expressions keep escaped punctuation.</li>
+                <li>Tabs and saving: Save works in the hex view, a draft of a file that’s already open comes back as its own untitled tab, saving the open project as text updates the project, and Close, Close All and Exit say when a tab is still saving. Discard on exit keeps files on servers.</li>
+                <li>Files with names Windows would change (ending in a dot or space, or named like a device) keep their real path, renaming works on paths longer than 260 characters, backups of files without an extension work, and FTPS refuses files that are too large, times out cleanly and says when the name or password is wrong.</li>
+                <li>Copying whole lines from several carets pastes one line at each caret again. Numeric sort orders decimals and mixed text consistently, JSON to CSV refuses arrays of plain values and keeps big numbers exactly, Toggle italic removes italic from bold italic text, and Folder compare treats links as other items.</li>
+            </ul>
+        </article>
+        <article>
             <h2>2026.12.6+10</h2>
             <time datetime="2026-12-06">December 6, 2026</time>
             <ul>

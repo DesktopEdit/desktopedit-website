@@ -39,6 +39,14 @@
     <main class="release-history shell" id="main">
         <h1>What's new</h1>
         <article>
+            <h2>2026.12.8+2</h2>
+            <time datetime="2026-12-08">December 8, 2026</time>
+            <ul>
+                <li>If a file you have open is deleted outside DesktopEdit and you choose to save it there again, DesktopEdit now checks once more before writing. If another program put a file back at that spot in the meantime, you’re told about the conflict instead of that file being overwritten.</li>
+                <li>Overwriting bytes on disk from the hex view now saves through a temporary copy, like every other save. If something goes wrong partway through, the file is left as it was instead of half-written, and a change made by another program is still caught first.</li>
+            </ul>
+        </article>
+        <article>
             <h2>2026.12.8+1</h2>
             <time datetime="2026-12-08">December 8, 2026</time>
             <ul>

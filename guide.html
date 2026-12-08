@@ -91,7 +91,9 @@
         <article>
             <h2>Appearance</h2>
             <ul>
-                <li>View → Editor display → Theme picks the color theme. Windows default follows your Windows setting for light or dark mode.</li>
+                <li>View → Theme picks the color theme. Windows default follows your Windows setting for light or dark mode. Besides Light, Dark, Soft Light and High Contrast there are Dracula, Monokai, Solarized Dark and Light, One Dark, Nord and Gruvbox. Choose theme… shows each one as you move through the list.</li>
+                <li>File → Import theme… reads a VS Code color theme (a <code>.json</code> theme file or a <code>.vsix</code> extension) and adds it to your themes folder. View → Theme → Open themes folder shows that folder; themes you add or change there show up right away.</li>
+                <li>View → Theme → Theme colors… changes any single color and saves or shares the result as a <code>.desktopedit-theme</code> file. Its format is JSON: <code>{"desktopEditTheme": 1, "name": "My theme", "base": "dark", "colors": {"text": "#cdd6f4", "base": "#1e1e2e"}}</code>, where <code>base</code> (dark, light, soft or contrast) fills in every color the file leaves out. The color names are base, panel, control, hover, edge, text, muted, accent, selection, line-highlight, cursor, gutter, gutter-text, tab-active, status, status-text, find-match, invisible, diff-added, diff-removed and syntax-keyword, -string, -number, -function, -type and -comment.</li>
                 <li>Zoom with Ctrl+= and Ctrl+−, and reset with Ctrl+Alt+0.</li>
                 <li>Every keyboard shortcut can be changed in the keyboard settings.</li>
             </ul>

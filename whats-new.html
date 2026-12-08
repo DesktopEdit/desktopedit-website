@@ -39,6 +39,23 @@
     <main class="release-history shell" id="main">
         <h1>What's new</h1>
         <article>
+            <h2>2026.12.8+4</h2>
+            <time datetime="2026-12-08">December 8, 2026</time>
+            <ul>
+                <li>New: the theme can follow Windows. View → Editor display → Theme (or the theme button) offers Windows default next to Light, Dark and the other themes, and the title bar follows the theme too.</li>
+                <li>Encodings: Shift-JIS, GBK, Big5, EUC-KR and Cyrillic (Windows-1251) files are recognized when they open and can be picked from the encoding list. Format → Reopen as UTF-8 is new.</li>
+                <li>A text file with a stray NUL byte still opens in the hex view, but a note now says why and offers Open as text.</li>
+                <li>Find in Files: Enter runs the search, Ctrl+Shift+F opens it, and the panel shows which folder it will search.</li>
+                <li>Saving: the mixed line endings question now offers Save as is and says that Yes converts every line to CRLF. When the file changed on disk, the message offers Compare, Reload and Overwrite right there. Read-only files are marked as soon as they open.</li>
+                <li>Large files: the viewer for very big files shows line numbers, and Go to line (Ctrl+G) works there. Going past the last line says so.</li>
+                <li>Passing a folder to DesktopEdit.exe opens it in the Explorer panel. Compare offers Last commit only for files in a git repository, and otherwise starts with the last saved version or the file on disk.</li>
+                <li>Keys: Ctrl+R puts the cursor in the Find box, Shift+F3 is Find previous, Ctrl+Shift+V pastes plain text, and the next and previous difference keys now match.</li>
+                <li>JSON: Sort keys is in the JSON submenu, and Format JSON on broken JSON jumps to the error.</li>
+                <li>Smaller fixes: the File menu fits short windows, tabs no longer push the editor down when they overflow, status bar messages clear when you switch tabs, the status bar names the language, new files start as “Untitled 1” with Windows line endings, screen readers announce tabs as tabs, and the installer can start DesktopEdit when it finishes.</li>
+                <li>Help → User guide opens the new online guide.</li>
+            </ul>
+        </article>
+        <article>
             <h2>2026.12.8+3</h2>
             <time datetime="2026-12-08">December 8, 2026</time>
             <ul>

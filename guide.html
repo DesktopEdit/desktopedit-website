@@ -45,6 +45,7 @@
                 <li>Open a file with File › Open (Ctrl+O), by dragging it onto the window, or from Explorer with “Open with.”</li>
                 <li>Open a folder with File › Open folder as workspace (Alt+Shift+O). You can also pass a folder to <code>DesktopEdit.exe</code>, and it opens in the Explorer panel.</li>
                 <li>Go to file (Ctrl+Q) finds any file in the open folder by name.</li>
+                <li>Ctrl+Tab or Ctrl+Page Down moves to the next tab, and Ctrl+Shift+Tab or Ctrl+Page Up to the previous one.</li>
                 <li>Files that can’t be edited are marked read-only as soon as they open.</li>
                 <li>A file that looks like binary data opens in the hex view with a note explaining why. Choose Open as text if it’s really a text file.</li>
             </ul>
@@ -53,7 +54,7 @@
             <h2>Encodings and line endings</h2>
             <ul>
                 <li>DesktopEdit detects UTF-8, UTF-16, Windows ANSI and common East Asian and Cyrillic encodings (Shift-JIS, GBK, Big5, EUC-KR and Windows-1251). The status bar shows the encoding. If a file looks garbled, use Reopen as (or Reopen as UTF-8) to read it with another encoding.</li>
-                <li>New files use Windows line endings (CRLF). If a file mixes line endings, DesktopEdit asks when you save: convert everything to CRLF, or save it as is.</li>
+                <li>New files use Windows line endings (CRLF). If a file mixes line endings, DesktopEdit asks when you save: keep them as they are (the default), convert everything to one kind, or cancel.</li>
             </ul>
         </article>
         <article>
@@ -69,7 +70,7 @@
             <h2>Saving safely</h2>
             <ul>
                 <li>Every save writes a temporary copy first, so a failed save never leaves a half-written file.</li>
-                <li>If another program changed the file since you opened it, DesktopEdit tells you before saving. You can compare the two versions, reload the file from disk, or overwrite it.</li>
+                <li>If another program changed the file since you opened it, DesktopEdit tells you before saving. You can compare the two versions, reload the file from disk, or overwrite it. When a file you have edited changes on disk, DesktopEdit offers the same choices before reloading, with Compare first.</li>
                 <li>Unsaved changes are kept in a recovery store, so they come back if DesktopEdit closes unexpectedly.</li>
             </ul>
         </article>
@@ -84,7 +85,8 @@
         <article>
             <h2>Hex view and comparing</h2>
             <ul>
-                <li>Ctrl+H switches the current file to the hex view and back. (Help › Review settings can make Ctrl+H open Replace instead.)</li>
+                <li>Ctrl+H switches the current file to the hex view and back. The first time you press it, DesktopEdit says so and how to make Ctrl+H open Replace instead (Help › Review settings). Ctrl+R always opens Replace.</li>
+                <li>The hex toolbar groups its controls into View, Bytes, Find and Replace. Byte edits can be undone with Ctrl+Z.</li>
                 <li>Compare a file with another file, with its saved copy on disk, or with the last commit when it’s in a Git repository. Ctrl+Alt+F7 jumps to the next difference and Ctrl+Alt+Shift+F7 to the previous one.</li>
             </ul>
         </article>
@@ -94,7 +96,7 @@
                 <li>View › Theme picks the color theme. Windows default follows your Windows setting for light or dark mode. Besides Light, Dark, Soft Light and High Contrast there are Dracula, Gruvbox, Monokai, Nord, One Dark, and Solarized Dark and Light. Choose theme… shows each one as you move through the list. The light/dark button in the title bar opens the same Theme menu.</li>
                 <li>File › Import theme… reads a VS Code color theme (a <code>.json</code> theme file or a <code>.vsix</code> extension) and adds it to your themes folder. View › Theme › Open themes folder shows that folder; themes you add or change there show up right away.</li>
                 <li>View › Theme › Theme colors… changes any single color and saves or shares the result as a <code>.desktopedit-theme</code> file. Its format is JSON: <code>{"desktopEditTheme": 1, "name": "My theme", "base": "dark", "colors": {"text": "#cdd6f4", "base": "#1e1e2e"}}</code>, where <code>base</code> (dark, light, soft or contrast) fills in every color the file leaves out. The color names are base, panel, control, hover, edge, text, muted, accent, selection, line-highlight, cursor, gutter, gutter-text, tab-active, status, status-text, find-match, invisible, diff-added, diff-removed and syntax-keyword, -string, -number, -function, -type and -comment.</li>
-                <li>If a theme’s text is hard to read, DesktopEdit asks whether to keep it, edit its colors or switch back, and keeps the menus, dialogs, sidebar, tabs and breadcrumb readable either way.</li>
+                <li>If a theme’s text is hard to read, DesktopEdit asks before using it: use it anyway, edit its colors, or keep your current theme (the default). Menus, dialogs, the sidebar, tabs and the breadcrumb stay readable either way.</li>
                 <li>Zoom with Ctrl+= and Ctrl+−, and reset with Ctrl+Alt+0.</li>
                 <li>Every keyboard shortcut can be changed in the keyboard settings.</li>
                 <li>The Settings menu is grouped by task: Editing, Files and saving, Search, then the app itself.</li>

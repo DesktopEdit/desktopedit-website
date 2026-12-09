@@ -281,6 +281,12 @@ kbd {
 .release-history { padding-block: clamp(42px, 6vw, 90px); }
 .release-history article { max-width: 76ch; padding-block: 24px; border-bottom: 1px solid var(--border); }
 .release-history time, .release-history li { color: var(--muted); }
+/* The user guide flows into columns on wide screens and stays one column on phones. */
+.guide { column-width: 46ch; column-gap: clamp(32px, 4vw, 64px); }
+.guide > :not(article) { column-span: all; }
+.guide > h1 { margin-bottom: 18px; }
+.guide > p { max-width: 90ch; }
+.guide article { max-width: none; break-inside: avoid; }
 .site-footer { border-top: 1px solid var(--border); color: var(--muted); font-size: .83rem; }
 .footer-inner { min-height: 75px; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; padding-block: 18px; }
 .footer-inner a { text-underline-offset: 3px; }

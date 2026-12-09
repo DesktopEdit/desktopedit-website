@@ -12,7 +12,7 @@
     <link rel="icon" href="assets/DesktopEdit-small.svg?v=5" type="image/svg+xml" sizes="any">
     <link rel="apple-touch-icon" href="assets/DesktopEdit-500.png?v=5">
     <script src="theme.js?v=20261207"></script>
-    <link rel="stylesheet" href="styles.css?v=20261207">
+    <link rel="stylesheet" href="styles.css?v=20261208">
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -36,14 +36,14 @@
             </div>
         </div>
     </header>
-    <main class="release-history shell" id="main">
+    <main class="release-history guide shell" id="main">
         <h1>User guide</h1>
-        <p>DesktopEdit is a free text and hex editor for Windows. This page covers the basics and the features people most often miss. Every command is also in the Command Palette (Ctrl+Shift+P), and Help → Review settings walks you through the most important options.</p>
+        <p>DesktopEdit is a free text and hex editor for Windows. This page covers the basics and the features people most often miss. Every command is also in the Command Palette (Ctrl+Shift+P), and Help › Review settings walks you through the most important options.</p>
         <article>
             <h2>Opening files and folders</h2>
             <ul>
-                <li>Open a file with File → Open (Ctrl+O), by dragging it onto the window, or from Explorer with “Open with.”</li>
-                <li>Open a folder with File → Open folder as workspace (Alt+Shift+O). You can also pass a folder to <code>DesktopEdit.exe</code>, and it opens in the Explorer panel.</li>
+                <li>Open a file with File › Open (Ctrl+O), by dragging it onto the window, or from Explorer with “Open with.”</li>
+                <li>Open a folder with File › Open folder as workspace (Alt+Shift+O). You can also pass a folder to <code>DesktopEdit.exe</code>, and it opens in the Explorer panel.</li>
                 <li>Go to file (Ctrl+Q) finds any file in the open folder by name.</li>
                 <li>Files that can’t be edited are marked read-only as soon as they open.</li>
                 <li>A file that looks like binary data opens in the hex view with a note explaining why. Choose Open as text if it’s really a text file.</li>
@@ -84,16 +84,16 @@
         <article>
             <h2>Hex view and comparing</h2>
             <ul>
-                <li>Ctrl+H switches the current file to the hex view and back. (Help → Review settings can make Ctrl+H open Replace instead.)</li>
+                <li>Ctrl+H switches the current file to the hex view and back. (Help › Review settings can make Ctrl+H open Replace instead.)</li>
                 <li>Compare a file with another file, with its saved copy on disk, or with the last commit when it’s in a Git repository. Ctrl+Alt+F7 jumps to the next difference and Ctrl+Alt+Shift+F7 to the previous one.</li>
             </ul>
         </article>
         <article>
             <h2>Appearance</h2>
             <ul>
-                <li>View → Theme picks the color theme. Windows default follows your Windows setting for light or dark mode. Besides Light, Dark, Soft Light and High Contrast there are Dracula, Monokai, Solarized Dark and Light, One Dark, Nord and Gruvbox. Choose theme… shows each one as you move through the list.</li>
-                <li>File → Import theme… reads a VS Code color theme (a <code>.json</code> theme file or a <code>.vsix</code> extension) and adds it to your themes folder. View → Theme → Open themes folder shows that folder; themes you add or change there show up right away.</li>
-                <li>View → Theme → Theme colors… changes any single color and saves or shares the result as a <code>.desktopedit-theme</code> file. Its format is JSON: <code>{"desktopEditTheme": 1, "name": "My theme", "base": "dark", "colors": {"text": "#cdd6f4", "base": "#1e1e2e"}}</code>, where <code>base</code> (dark, light, soft or contrast) fills in every color the file leaves out. The color names are base, panel, control, hover, edge, text, muted, accent, selection, line-highlight, cursor, gutter, gutter-text, tab-active, status, status-text, find-match, invisible, diff-added, diff-removed and syntax-keyword, -string, -number, -function, -type and -comment.</li>
+                <li>View › Theme picks the color theme. Windows default follows your Windows setting for light or dark mode. Besides Light, Dark, Soft Light and High Contrast there are Dracula, Gruvbox, Monokai, Nord, One Dark, and Solarized Dark and Light. Choose theme… shows each one as you move through the list.</li>
+                <li>File › Import theme… reads a VS Code color theme (a <code>.json</code> theme file or a <code>.vsix</code> extension) and adds it to your themes folder. View › Theme › Open themes folder shows that folder; themes you add or change there show up right away.</li>
+                <li>View › Theme › Theme colors… changes any single color and saves or shares the result as a <code>.desktopedit-theme</code> file. Its format is JSON: <code>{"desktopEditTheme": 1, "name": "My theme", "base": "dark", "colors": {"text": "#cdd6f4", "base": "#1e1e2e"}}</code>, where <code>base</code> (dark, light, soft or contrast) fills in every color the file leaves out. The color names are base, panel, control, hover, edge, text, muted, accent, selection, line-highlight, cursor, gutter, gutter-text, tab-active, status, status-text, find-match, invisible, diff-added, diff-removed and syntax-keyword, -string, -number, -function, -type and -comment.</li>
                 <li>Zoom with Ctrl+= and Ctrl+−, and reset with Ctrl+Alt+0.</li>
                 <li>Every keyboard shortcut can be changed in the keyboard settings.</li>
             </ul>
@@ -101,8 +101,8 @@
         <article>
             <h2>Getting help</h2>
             <ul>
-                <li>Help → About shows your version, in the form “2026.12.08 (build 6).” The same version appears on the download page.</li>
-                <li>DesktopEdit checks for updates on its own. You can check now, or turn this off, in Help → Review settings.</li>
+                <li>Help › About shows your version, in the form “2026.12.08 (build 6).” The same version appears on the download page.</li>
+                <li>DesktopEdit checks for updates on its own. You can check now, or turn this off, in Help › Review settings.</li>
             </ul>
         </article>
         <a class="release-history-link" href="./#download">Download DesktopEdit</a>

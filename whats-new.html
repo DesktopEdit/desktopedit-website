@@ -39,6 +39,28 @@
     <main class="release-history shell" id="main">
         <h1>What's new</h1>
         <article>
+            <h2>2026.12.9+4</h2>
+            <time datetime="2026-12-09">December 9, 2026</time>
+            <ul>
+                <li>The title bar’s Minimize, Maximize and Close buttons are the same size, like Windows’ own.</li>
+                <li>When a file changes on disk several times while DesktopEdit is asking about it, Reload loads the newest version instead of asking again. Your unsaved edits are still protected.</li>
+                <li>The status bar’s JSON error keeps up with your edits, right after each edit, undo and redo, without moving the caret. Click it to go to the error.</li>
+                <li>Hex view highlights the byte at the cursor in both the hex and the text column, so you can see which byte typing will change. The offset box shows 0x in front of the offset, as the status bar does.</li>
+                <li>Hex view: Save warns when bytes typed in the BYTES box haven’t been applied yet, and a bad offset or byte entry puts the cursor in the box to fix.</li>
+                <li>Hex Replace with no match at the cursor first finds the next match and says where it is; click Replace again to replace it.</li>
+                <li>Compare bytes with another file… (was “Compare saved bytes…”) says what to pick, notes when unsaved edits aren’t included, and explains why it can’t run on a new document.</li>
+                <li>Ctrl+Shift+T puts a reopened tab back where it was.</li>
+                <li>Find in Files results keep more lines in view when other panels are open, and scroll into view when you search with File filters open. Switching tabs folds the File filters away.</li>
+                <li>Find panel: Next, Previous, Select all, Replace, Replace all, Count all, List lines and Filter lines are grayed out while Find is empty.</li>
+                <li>Quick Find (Ctrl+F) follows the Find panel’s Regex, Match case and Whole word boxes, and says which are on.</li>
+                <li>A path too long for Windows’ Open dialog explains what happened and suggests dragging the file in instead. Long status messages end in “…” and show in full when you point at them.</li>
+                <li>Command palette: encodings say whether they save or reopen (“Save as › ANSI 1252”), Import theme… is listed once, and Exit is listed.</li>
+                <li>Alt+Z says “Word wrap on” or “Word wrap off”. The toolbar’s close button is now called Close tab.</li>
+                <li>Screen readers hear each Review settings choice by its own name, with its explanation kept apart.</li>
+                <li>The hex typing hint stays until you press Enter or Esc.</li>
+            </ul>
+        </article>
+        <article>
             <h2>2026.12.9+2</h2>
             <time datetime="2026-12-09">December 9, 2026</time>
             <ul>

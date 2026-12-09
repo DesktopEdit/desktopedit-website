@@ -61,7 +61,7 @@
             <ul>
                 <li>Quick Find (Ctrl+F) searches the current file as you type. F3 finds the next match and Shift+F3 the previous one.</li>
                 <li>Replace (Ctrl+R) puts the cursor in the Find box, ready to type.</li>
-                <li>Find in Files (Ctrl+Shift+F) searches every file in a folder and shows which folder it will search. Press Enter to run the search.</li>
+                <li>Find in Files (Ctrl+Shift+F) searches every file in a folder and shows which folder it will search. Press Enter to run the search. If some files are skipped, such as binary files, very large files or folders it can’t read, the summary says how many; hover or click it to see each file and why, and Show results in Output lists them too.</li>
                 <li>Go to line (Ctrl+G) also accepts a relative line, such as <code>+10</code> or <code>-5</code>.</li>
             </ul>
         </article>
@@ -91,11 +91,13 @@
         <article>
             <h2>Appearance</h2>
             <ul>
-                <li>View › Theme picks the color theme. Windows default follows your Windows setting for light or dark mode. Besides Light, Dark, Soft Light and High Contrast there are Dracula, Gruvbox, Monokai, Nord, One Dark, and Solarized Dark and Light. Choose theme… shows each one as you move through the list.</li>
+                <li>View › Theme picks the color theme. Windows default follows your Windows setting for light or dark mode. Besides Light, Dark, Soft Light and High Contrast there are Dracula, Gruvbox, Monokai, Nord, One Dark, and Solarized Dark and Light. Choose theme… shows each one as you move through the list. The light/dark button in the title bar opens the same Theme menu.</li>
                 <li>File › Import theme… reads a VS Code color theme (a <code>.json</code> theme file or a <code>.vsix</code> extension) and adds it to your themes folder. View › Theme › Open themes folder shows that folder; themes you add or change there show up right away.</li>
                 <li>View › Theme › Theme colors… changes any single color and saves or shares the result as a <code>.desktopedit-theme</code> file. Its format is JSON: <code>{"desktopEditTheme": 1, "name": "My theme", "base": "dark", "colors": {"text": "#cdd6f4", "base": "#1e1e2e"}}</code>, where <code>base</code> (dark, light, soft or contrast) fills in every color the file leaves out. The color names are base, panel, control, hover, edge, text, muted, accent, selection, line-highlight, cursor, gutter, gutter-text, tab-active, status, status-text, find-match, invisible, diff-added, diff-removed and syntax-keyword, -string, -number, -function, -type and -comment.</li>
+                <li>If a theme’s text is hard to read, DesktopEdit asks whether to keep it, edit its colors or switch back, and keeps the menus, dialogs, sidebar, tabs and breadcrumb readable either way.</li>
                 <li>Zoom with Ctrl+= and Ctrl+−, and reset with Ctrl+Alt+0.</li>
                 <li>Every keyboard shortcut can be changed in the keyboard settings.</li>
+                <li>The Settings menu is grouped by task: Editing, Files and saving, Search, then the app itself.</li>
             </ul>
         </article>
         <article>

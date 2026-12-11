@@ -44,3 +44,62 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', wire);
   else wire();
 })();
+
+// Click counting: pressing Download Portable or Download Installer, or a link that leaves DesktopEdit.com, sends a
+// short note to EmuKey's counter (de-get, desktopedit/server/usage-stats): what was clicked, on which page, and how
+// the visit began. No cookies, and nothing about who the visitor is (privacy.html, "This website").
+(function () {
+    var ENDPOINT = 'https://de-get.desktopedit.workers.dev/click';
+    var OWN = /^(www\.)?desktopedit\.com$/;
+
+    function cut(value, length) { return String(value || '').slice(0, length); }
+
+    // An address on someone's home network is never sent.
+    function publicSite(host) {
+        return host.indexOf('.') > 0 && !/^[\d.]+$/.test(host) && host !== location.hostname && !OWN.test(host)
+            && !/\.(local|lan|home|internal|localdomain|home\.arpa|ts\.net)$/.test(host);
+    }
+
+    // How the visit began, noted on its first page and kept for this tab only: the outside page that linked here
+    // (without its ?query or #hash), the page landed on and any utm_ tags.
+    var visit = null;
+    try { visit = JSON.parse(sessionStorage.getItem('de-visit')); } catch (e) {}
+    if (!visit) {
+        var ref = '';
+        try {
+            var from = new URL(document.referrer);
+            if (/^https?:$/.test(from.protocol) && publicSite(from.hostname)) ref = from.origin + from.pathname;
+        } catch (e) {}
+        var query = new URLSearchParams(location.search);
+        visit = { ref: cut(ref, 200), landing: cut(location.pathname, 120) };
+        ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (tag) {
+            if (query.get(tag)) visit[tag] = cut(query.get(tag), 60);
+        });
+        try { sessionStorage.setItem('de-visit', JSON.stringify(visit)); } catch (e) {}
+    }
+
+    // fetch with keepalive rather than sendBeacon, which some privacy extensions block outright; never in the way of
+    // the link.
+    function note(kind, target) {
+        var click = { kind: kind, target: cut(target, 200), page: cut(location.pathname, 120) };
+        for (var key in visit) click[key] = visit[key];
+        try {
+            fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(click) })
+                .catch(function () { try { navigator.sendBeacon(ENDPOINT, JSON.stringify(click)); } catch (e) {} });
+        } catch (e) {}
+    }
+
+    function clicked(event) {
+        if (event.type === 'auxclick' && event.button !== 1) return; // middle-click opens a new tab
+        var link = event.target.closest && event.target.closest('a[href]');
+        if (!link || !/^https?:$/.test(link.protocol)) return;
+        if (link.hostname === location.hostname || OWN.test(link.hostname)) {
+            var file = /\/downloads\/[^/]+\/(DesktopEdit\.(exe|msi))$/.exec(link.pathname);
+            if (file) note('download', file[1]);
+            return;
+        }
+        note('outbound', link.hostname.replace(/^www\./, '') + link.pathname);
+    }
+    document.addEventListener('click', clicked, true);
+    document.addEventListener('auxclick', clicked, true);
+})();

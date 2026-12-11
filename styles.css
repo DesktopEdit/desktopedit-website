@@ -337,3 +337,7 @@ kbd {
 .theme-switch button[aria-pressed="true"] { background: var(--gold); color: #1c1506; }
 .theme-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .theme-switch svg { width: 18px; height: 18px; }
+
+/* Site review fixes 2026-12-11 */
+.trust-note { margin-top: 4px; font-weight: 600; color: var(--text, inherit); }
+@media (max-width: 480px) { nav a[href$="#shortcuts"] { display: none; } }

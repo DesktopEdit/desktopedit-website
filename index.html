@@ -3,22 +3,74 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="DesktopEdit is a Windows text and hex editor with large-file paging, workspace search and replace, SFTP and FTPS remote files, macros, 118 text tools, column editing, Git change marks, draft recovery, and formatting for JSON, XML, HTML, and SQL. Download the portable EXE or MSI installer.">
+    <meta name="description" content="Free, signed Windows text and hex editor: huge files, find in files, SFTP and FTPS, macros, JSON/XML/SQL tools. Portable EXE or MSI installer.">
+    <link rel="canonical" href="https://desktopedit.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="DesktopEdit">
+    <meta property="og:title" content="DesktopEdit – Free Text &amp; Hex Editor for Windows 10 and 11">
+    <meta property="og:description" content="Free, signed Windows text and hex editor: huge files, find in files, SFTP and FTPS, macros, JSON/XML/SQL tools. Portable EXE or MSI installer.">
+    <meta property="og:url" content="https://desktopedit.com/">
+    <meta property="og:image" content="https://desktopedit.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="DesktopEdit editing a TypeScript file in the Dark theme">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="#faf8f0" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#11110f" media="(prefers-color-scheme: dark)">
-    <title>DesktopEdit | Text Editor for Windows</title>
+    <title>DesktopEdit – Free Text &amp; Hex Editor for Windows 10 and 11</title>
     <link rel="icon" href="assets/DesktopEdit.ico?v=5" sizes="any">
     <link rel="icon" href="assets/DesktopEdit-small.svg?v=5" type="image/svg+xml" sizes="any">
     <link rel="apple-touch-icon" href="assets/DesktopEdit-500.png?v=5">
-    <script src="theme.js?v=20261208"></script>
-    <link rel="stylesheet" href="styles.css?v=20261207">
+    <script src="theme.js?v=20261211"></script>
+    <link rel="stylesheet" href="styles.css?v=20261211">
+    <script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "DesktopEdit",
+  "url": "https://desktopedit.com/",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "offers": {
+   "@type": "Offer",
+   "price": "0",
+   "priceCurrency": "USD"
+  },
+  "downloadUrl": "https://desktopedit.com/#download",
+  "image": "https://desktopedit.com/assets/DesktopEdit-500.png",
+  "screenshot": "https://desktopedit.com/assets/screens/hero-1440.webp",
+  "publisher": {
+   "@type": "Organization",
+   "name": "EmuKey LLC",
+   "url": "https://emukey.com/"
+  }
+ },
+ {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "EmuKey LLC",
+  "url": "https://emukey.com/",
+  "logo": "https://emukey.com/assets/emukey-logo.png",
+  "address": {
+   "@type": "PostalAddress",
+   "addressRegion": "WI",
+   "addressCountry": "US"
+  },
+  "sameAs": [
+   "https://emukey.com/",
+   "https://github.com/DesktopEdit"
+  ]
+ }
+]
+    </script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header" id="top">
         <div class="shell header-inner">
-            <a class="brand" href="#top">
+            <a class="brand" href="./">
                 <img class="brand-mark" src="assets/DesktopEdit.svg?v=5" width="42" height="42" alt="">
                 <span>DesktopEdit</span>
             </a>
@@ -26,6 +78,7 @@
                 <a href="#features">Features</a>
                 <a href="#screenshots">Screenshots</a>
                 <a href="#shortcuts">Shortcuts</a>
+                <a href="guide.html">Guide</a>
                 <a href="whats-new.html">What's New</a>
                 <a class="nav-download" href="#download">Download</a>
             </nav>
@@ -40,7 +93,7 @@
     <main id="main">
         <section class="hero shell" aria-labelledby="hero-title">
             <div class="hero-copy">
-                <p class="platform">Windows text editor</p>
+                <p class="platform">Free text and code editor for Windows</p>
                 <h1 id="hero-title">DesktopEdit</h1>
                 <p class="intro">A Windows editor for code, large logs, structured data, binary files, and files on your servers. Search and replace across a workspace, inspect files side by side, pick up where you left off with draft recovery, and code in the color theme you like best.</p>
                 <div class="download-actions">
@@ -48,6 +101,7 @@
                     <a class="button button-outline" href="downloads/2026.12.10-1/DesktopEdit.msi" download>Download Installer</a>
                 </div>
                 <p class="download-note">Windows x64 · Portable EXE or MSI installer</p>
+                <p class="download-note trust-note">Free · Windows 10 and 11 · Signed by EmuKey LLC</p>
             </div>
 
             <figure class="hero-shot">
@@ -181,14 +235,14 @@
                     <h3>System requirements</h3>
                     <p>Windows 10 or 11, 64-bit. DesktopEdit uses the Microsoft Edge WebView2 Runtime, which is already on Windows 10 and 11. If it's missing, the installer adds it for you (this needs an internet connection). For the portable app, <a href="https://developer.microsoft.com/en-us/microsoft-edge/webview2/">get it from Microsoft</a>.</p>
                 </div>
-                <p class="release-note">Both downloads are signed by EmuKey LLC.</p>
+                <p class="release-note">Both downloads are signed by EmuKey LLC. To check, right-click the file, choose Properties, then Digital Signatures, or compare its SHA-256 with <code>Get-FileHash</code> in PowerShell. Windows SmartScreen may still ask for a click while a new release builds its reputation.</p>
             </div>
         </section>
     </main>
 
     <footer class="site-footer">
         <div class="shell footer-inner">
-            <p>DesktopEdit by <a href="https://emukey.com/">EmuKey LLC</a> · <a href="privacy.html">Privacy</a></p>
+            <p>DesktopEdit by <a href="https://emukey.com/">EmuKey LLC</a>, Wisconsin, USA · <a href="https://emukey.com/support">Support</a> · <a href="privacy.html">Privacy</a></p>
         </div>
     </footer>
 </body>

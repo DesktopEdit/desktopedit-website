@@ -341,3 +341,15 @@ kbd {
 /* Site review fixes 2026-12-11 */
 .trust-note { margin-top: 4px; font-weight: 600; color: var(--text, inherit); }
 @media (max-width: 480px) { nav a[href$="#shortcuts"] { display: none; } }
+
+/* Home page slim-down 2026-12-11: at most three feature columns, a calmer hero,
+   shortcuts across the full width, and the features page. */
+.hero { padding-block: clamp(36px, 4vw, 64px) clamp(32px, 4vw, 56px); }
+@media (min-width: 1500px) { .feature-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.features .more-link { margin-top: 22px; font-weight: 600; }
+.shortcuts { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+@media (min-width: 701px) { .key-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; }
+  .key-list > div:nth-last-child(2) { border-bottom: 0; } }
+.release-links { margin-top: 18px; }
+.page-title { font-size: clamp(2.2rem, 5vw, 3.4rem); margin-top: clamp(36px, 4vw, 64px); }
+.page-lead { color: var(--muted); margin-top: 12px; }

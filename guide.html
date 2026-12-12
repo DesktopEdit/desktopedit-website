@@ -50,7 +50,7 @@
     </header>
     <main class="release-history guide shell" id="main">
         <h1>User guide</h1>
-        <p>DesktopEdit is a free text and hex editor for Windows. This page covers the basics and the features people most often miss. Every command is also in the Command Palette (Ctrl+Shift+P), and Settings › Settings wizard walks you through the most important options.</p>
+        <p>DesktopEdit is a free text and hex editor for Windows. This page covers the basics and the features people most often miss. Every command is also in the Command Palette (Ctrl+Shift+P), and Settings › Settings wizard walks you through the most important options. It opens only when you choose it.</p>
         <article>
             <h2>Opening files and folders</h2>
             <ul>
@@ -109,6 +109,7 @@
                 <li>File › Import theme… reads a VS Code color theme (a <code>.json</code> theme file or a <code>.vsix</code> extension) and adds it to your themes folder. View › Theme › Open themes folder shows that folder; themes you add or change there show up right away.</li>
                 <li>View › Theme › Theme colors… changes any single color and saves or shares the result as a <code>.desktopedit-theme</code> file. Its format is JSON: <code>{"desktopEditTheme": 1, "name": "My theme", "base": "dark", "colors": {"text": "#cdd6f4", "base": "#1e1e2e"}}</code>, where <code>base</code> (dark, light, soft or contrast) fills in every color the file leaves out. The color names are base, panel, control, hover, edge, text, muted, accent, selection, line-highlight, cursor, gutter, gutter-text, tab-active, status, status-text, find-match, invisible, diff-added, diff-removed and syntax-keyword, -string, -number, -function, -type and -comment.</li>
                 <li>If a theme’s text is hard to read, DesktopEdit asks before using it: use it anyway, edit its colors, or keep your current theme (the default). Menus, dialogs, the sidebar, tabs and the breadcrumb stay readable either way.</li>
+                <li>Plain text mode (Settings › Plain text mode, or the T button beside the light/dark button) gives you a bare page for plain writing: it turns off the code extras such as sticky scroll, the breadcrumb bar, folding arrows, git change marks, matching brackets and code suggestions, hides line numbers and closes the sidebar. A plain T means the mode is on; a struck-through T means it’s off. Turn it off and everything comes back as you had it. Each extra can also be turned on or off by itself in Settings › Editor display.</li>
                 <li>Zoom with Ctrl+= and Ctrl+−, and reset with Ctrl+Alt+0.</li>
                 <li>Every keyboard shortcut can be changed in the keyboard settings.</li>
                 <li>The Settings menu is grouped by task: Editing, Files and saving, Search, then the app itself.</li>
